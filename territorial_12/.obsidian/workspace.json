@@ -1,0 +1,186 @@
+{
+  "main": {
+    "id": "a08bd57b05bde0ae",
+    "type": "split",
+    "children": [
+      {
+        "id": "a8bda9a82d77c126",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3d02efb39b496a75",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "material_estudio/Guía de Preparación para Pruebas de Competencias Funcionales.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Guía de Preparación para Pruebas de Competencias Funcionales"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c41f429582535bea",
+    "type": "split",
+    "children": [
+      {
+        "id": "c9610f7dd037c070",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f66eff3b4d042944",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "3a12e52a7db32dc3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "06fd0e24914684ef",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a9a2927938fe4d4a",
+    "type": "split",
+    "children": [
+      {
+        "id": "09cdb128cbe38053",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "585fbdd03dcf3795",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "material_estudio/Guía de Preparación para Pruebas de Competencias Funcionales.pdf",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de Guía de Preparación para Pruebas de Competencias Funcionales"
+            }
+          },
+          {
+            "id": "1d68e790518dc6c1",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "material_estudio/Guía de Preparación para Pruebas de Competencias Funcionales.pdf",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de Guía de Preparación para Pruebas de Competencias Funcionales"
+            }
+          },
+          {
+            "id": "3bfcaf257eb7361c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "2eeb33d78ecb7d95",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "efaad1e69d8f3d80",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "material_estudio/Guía de Preparación para Pruebas de Competencias Funcionales.pdf",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de Guía de Preparación para Pruebas de Competencias Funcionales"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "3d02efb39b496a75",
+  "lastOpenFiles": []
+}

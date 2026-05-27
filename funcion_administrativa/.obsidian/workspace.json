@@ -23,14 +23,12 @@
             "id": "b69f81e9f4aa01ef",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Principios.md",
-                "mode": "source",
-                "source": false
+                "file": "Guia del Derecho de Peticion.png"
               },
-              "icon": "lucide-file",
-              "title": "Principios"
+              "icon": "lucide-image",
+              "title": "Guia del Derecho de Peticion"
             }
           }
         ],
@@ -198,7 +196,10 @@
   },
   "active": "b69f81e9f4aa01ef",
   "lastOpenFiles": [
+    "Principios.md",
+    "Guia del Derecho de Peticion.png",
     "Principios Fundamentales del Procedimiento Administrativo Colombiano.pdf",
-    "Principios.md"
+    "Manual del Derecho de Petición en Colombia.md",
+    "Derecho de Peticion.png"
   ]
 }
