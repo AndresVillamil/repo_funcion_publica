@@ -4,35 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "ea492fa06b929543",
+        "id": "c4265a0fe4fe7ad0",
         "type": "tabs",
         "children": [
           {
-            "id": "659c37e692d924c9",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Principios Fundamentales del Procedimiento Administrativo Colombiano.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Principios Fundamentales del Procedimiento Administrativo Colombiano"
-            }
-          },
-          {
-            "id": "b69f81e9f4aa01ef",
+            "id": "f03e41ae6d7c9225",
             "type": "leaf",
             "state": {
               "type": "image",
               "state": {
-                "file": "Guia del Derecho de Peticion.png"
+                "file": "Derecho de Peticion.png"
               },
               "icon": "lucide-image",
-              "title": "Guia del Derecho de Peticion"
+              "title": "Derecho de Peticion"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -194,8 +181,9 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "b69f81e9f4aa01ef",
+  "active": "f03e41ae6d7c9225",
   "lastOpenFiles": [
+    "Sin título.canvas",
     "Principios.md",
     "Guia del Derecho de Peticion.png",
     "Principios Fundamentales del Procedimiento Administrativo Colombiano.pdf",
